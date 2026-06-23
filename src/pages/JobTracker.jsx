@@ -1,4 +1,5 @@
 import { Briefcase, Plus, Calendar, MoreHorizontal } from 'lucide-react'
+import SEOHead from '../components/ui/SEOHead'
 import PageHeader from '../components/ui/PageHeader'
 import StatCard from '../components/ui/StatCard'
 
@@ -38,6 +39,11 @@ const COLUMNS = [
 export default function JobTracker() {
   return (
     <div className="space-y-6">
+      <SEOHead
+        title="Job Tracker"
+        description="Track every job application in a visual Kanban board. Move applications through Applied, Interview, Offer, and Rejected stages effortlessly."
+        path="/job-tracker"
+      />
       <PageHeader
         icon={Briefcase}
         title="Job Tracker"

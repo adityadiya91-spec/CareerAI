@@ -1,4 +1,5 @@
 import { FileText, Sparkles, Eye, Download } from 'lucide-react'
+import SEOHead from '../components/ui/SEOHead'
 import PageHeader from '../components/ui/PageHeader'
 
 const TEMPLATES = [
@@ -13,6 +14,11 @@ const SECTIONS = ['Personal Info 👤', 'Summary 📝', 'Experience 💼', 'Educ
 export default function ResumeBuilder() {
   return (
     <div className="space-y-6">
+      <SEOHead
+        title="Resume Builder"
+        description="Create a professional, ATS-optimised resume in minutes using AI-powered templates and smart section suggestions."
+        path="/resume-builder"
+      />
       <PageHeader
         icon={FileText}
         title="Resume Builder"

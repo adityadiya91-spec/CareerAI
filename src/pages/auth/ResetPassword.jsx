@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { Bot, Eye, EyeOff, ShieldCheck } from 'lucide-react'
+import SEOHead from '../../components/ui/SEOHead'
 
 export default function ResetPassword() {
   const navigate = useNavigate()
@@ -14,6 +15,11 @@ export default function ResetPassword() {
 
   return (
     <div className="min-h-screen flex items-center justify-center px-4 py-12">
+      <SEOHead
+        title="Reset Password"
+        description="Create a new secure password for your CareerAI account. Enter and confirm your new password to complete the reset process."
+        path="/reset-password"
+      />
       <div className="w-full max-w-sm">
         <div className="flex flex-col items-center mb-8">
           <div className="w-12 h-12 rounded-2xl bg-primary flex items-center justify-center mb-3">

@@ -1,4 +1,5 @@
 import { Camera, Save } from 'lucide-react'
+import SEOHead from '../components/ui/SEOHead'
 import { useOutletContext } from 'react-router-dom'
 
 export default function Profile() {
@@ -6,6 +7,11 @@ export default function Profile() {
 
   return (
     <div className="space-y-6 max-w-2xl">
+      <SEOHead
+        title="My Profile"
+        description="View and update your CareerAI profile — personal details, job title, location, and account information."
+        path="/profile"
+      />
       <div>
         <h1 className="text-2xl sm:text-3xl font-bold tracking-tight">Profile</h1>
         <p className="text-sm text-muted-foreground mt-1">Manage your personal information and account details.</p>

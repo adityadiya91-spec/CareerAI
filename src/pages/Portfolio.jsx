@@ -1,4 +1,5 @@
 import { Globe, Rocket, Check } from 'lucide-react'
+import SEOHead from '../components/ui/SEOHead'
 import PageHeader from '../components/ui/PageHeader'
 
 const TEMPLATES = [
@@ -13,6 +14,11 @@ const SECTIONS = ['Home', 'About', 'Projects', 'Experience', 'Skills', 'Educatio
 export default function Portfolio() {
   return (
     <div className="space-y-6">
+      <SEOHead
+        title="Portfolio Generator"
+        description="Build a stunning personal portfolio website automatically from your resume data. Showcase projects, skills, and experience to stand out to recruiters."
+        path="/portfolio"
+      />
       <PageHeader
         icon={Globe}
         title="Portfolio Generator"

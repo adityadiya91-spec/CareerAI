@@ -1,4 +1,5 @@
 import { ScanText, Download, Database, Zap, CheckCircle2, AlertCircle } from 'lucide-react'
+import SEOHead from '../components/ui/SEOHead'
 import PageHeader from '../components/ui/PageHeader'
 import UploadZone from '../components/ui/UploadZone'
 
@@ -17,6 +18,11 @@ const RECENT_PARSES = [
 export default function ResumeParser() {
   return (
     <div className="space-y-6">
+      <SEOHead
+        title="Resume Parser"
+        description="Instantly extract structured data from any resume. Upload a PDF or DOCX and let AI identify skills, experience, and education automatically."
+        path="/resume-parser"
+      />
       <PageHeader
         icon={ScanText}
         iconColor="bg-violet-50 text-violet-600 dark:bg-violet-950/40 dark:text-violet-400"

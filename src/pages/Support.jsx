@@ -1,5 +1,6 @@
 import { useState } from 'react'
 import { LifeBuoy, Mail, MessageCircle, BookOpen, ChevronRight } from 'lucide-react'
+import SEOHead from '../components/ui/SEOHead'
 import PageHeader from '../components/ui/PageHeader'
 
 const CHANNELS = [
@@ -32,6 +33,11 @@ export default function Support() {
 
   return (
     <div className="space-y-8">
+      <SEOHead
+        title="Support Centre"
+        description="Get help with CareerAI. Browse our FAQs, start a live chat, send an email, or read documentation to resolve any issue quickly."
+        path="/support"
+      />
       <PageHeader
         icon={LifeBuoy}
         title="Support Center"

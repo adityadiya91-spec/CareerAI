@@ -57,11 +57,14 @@ export default function TopBar({ onMenuClick }) {
       <div className="flex-1" />
 
       {/* Search */}
-      <div className="hidden md:flex items-center gap-2 glass rounded-lg px-3 py-1.5 max-w-xs w-full border border-border/40">
-        <Search size={14} className="text-muted-foreground shrink-0" />
+      <div role="search" className="hidden md:flex items-center gap-2 glass rounded-lg px-3 py-1.5 max-w-xs w-full border border-border/40">
+        <Search size={14} className="text-muted-foreground shrink-0" aria-hidden="true" />
         <input
-          type="text"
+          type="search"
+          id="topbar-search"
+          name="search"
           placeholder="Search..."
+          aria-label="Search CareerAI"
           className="bg-transparent text-sm text-foreground placeholder:text-muted-foreground outline-none w-full"
         />
       </div>
@@ -87,6 +90,8 @@ export default function TopBar({ onMenuClick }) {
           onClick={() => setDropdownOpen(!dropdownOpen)}
           className="w-8 h-8 rounded-full bg-primary/10 flex items-center justify-center text-xs font-bold hover:opacity-80 transition-opacity"
           aria-label="User menu"
+          aria-expanded={dropdownOpen}
+          aria-haspopup="true"
         >
           {user?.initials || 'U'}
         </button>

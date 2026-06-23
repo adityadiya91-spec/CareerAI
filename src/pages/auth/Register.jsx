@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { Bot, Eye, EyeOff, Sparkles } from 'lucide-react'
 import { useAuth } from '../../context/AuthContext'
+import SEOHead from '../../components/ui/SEOHead'
 
 export default function Register() {
   const { register } = useAuth()
@@ -21,6 +22,11 @@ export default function Register() {
 
   return (
     <div className="min-h-screen flex items-center justify-center px-4 py-12">
+      <SEOHead
+        title="Create Account"
+        description="Create your free CareerAI account and unlock AI-powered resume building, ATS checking, cover letter generation, and job tracking tools."
+        path="/register"
+      />
       <div className="w-full max-w-sm">
         {/* Logo */}
         <div className="flex flex-col items-center mb-8">

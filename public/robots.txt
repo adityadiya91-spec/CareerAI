@@ -1,0 +1,11 @@
+# robots.txt — CareerAI (https://careerai.app)
+
+User-agent: *
+Allow: /
+
+# Block private account-only pages from being indexed
+Disallow: /profile
+Disallow: /settings
+
+# Sitemap
+Sitemap: https://careerai.app/sitemap.xml

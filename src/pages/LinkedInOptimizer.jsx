@@ -1,4 +1,5 @@
 import { Linkedin, Sparkles, Save } from 'lucide-react'
+import SEOHead from '../components/ui/SEOHead'
 import PageHeader from '../components/ui/PageHeader'
 
 const FIELDS = [
@@ -17,6 +18,11 @@ function SkeletonLine({ width = 'w-full' }) {
 export default function LinkedInOptimizer() {
   return (
     <div className="space-y-6">
+      <SEOHead
+        title="LinkedIn Profile Optimizer"
+        description="Optimise your LinkedIn profile with AI-powered suggestions. Improve your headline, summary, and experience sections to boost recruiter discoverability."
+        path="/linkedin-optimizer"
+      />
       <PageHeader
         icon={Linkedin}
         title="LinkedIn Optimizer"

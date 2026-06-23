@@ -1,4 +1,5 @@
 import { Sparkles, UploadCloud } from 'lucide-react'
+import SEOHead from '../components/ui/SEOHead'
 import PageHeader from '../components/ui/PageHeader'
 
 const OPTIONS = [
@@ -28,6 +29,11 @@ function SkeletonLines({ count = 5, variant = 'muted' }) {
 export default function ResumeOptimizer() {
   return (
     <div className="space-y-6">
+      <SEOHead
+        title="Resume Optimizer"
+        description="Let AI rewrite and enhance every section of your resume. Improve clarity, impact, and keyword density to maximise recruiter and ATS appeal."
+        path="/resume-optimizer"
+      />
       <PageHeader
         icon={Sparkles}
         title="Resume Optimizer"

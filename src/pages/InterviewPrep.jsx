@@ -1,4 +1,5 @@
 import { MessageSquare, Code, Users, Brain, Building2, Play } from 'lucide-react'
+import SEOHead from '../components/ui/SEOHead'
 import PageHeader from '../components/ui/PageHeader'
 
 const DIFFICULTIES = ['Easy', 'Medium', 'Hard']
@@ -15,6 +16,11 @@ const CATEGORIES = [
 export default function InterviewPrep() {
   return (
     <div className="space-y-6">
+      <SEOHead
+        title="Interview Prep"
+        description="Ace your next interview with AI-generated practice questions. Choose difficulty and category — behavioural, technical, system design, and more."
+        path="/interview-prep"
+      />
       <PageHeader
         icon={MessageSquare}
         title="Interview Preparation"

@@ -1,4 +1,5 @@
 import { Mail, Copy, Download } from 'lucide-react'
+import SEOHead from '../components/ui/SEOHead'
 import PageHeader from '../components/ui/PageHeader'
 
 const TONES = ['Professional', 'Friendly', 'Confident', 'Concise', 'Creative']
@@ -17,6 +18,11 @@ function SkeletonLines({ count = 5 }) {
 export default function CoverLetter() {
   return (
     <div className="space-y-6">
+      <SEOHead
+        title="Cover Letter Generator"
+        description="Generate compelling, personalised cover letters in seconds. Choose a tone, enter the role, and let AI craft the perfect introduction for your application."
+        path="/cover-letter"
+      />
       <PageHeader
         icon={Mail}
         title="Cover Letter Generator"

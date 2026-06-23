@@ -59,6 +59,7 @@ export default function Sidebar({ isOpen, onClose }) {
         <div
           className="fixed inset-0 z-40 bg-black/40 backdrop-blur-sm lg:hidden"
           onClick={onClose}
+          aria-hidden="true"
         />
       )}
 
@@ -88,7 +89,7 @@ export default function Sidebar({ isOpen, onClose }) {
         </div>
 
         {/* Navigation */}
-        <nav className="flex-1 overflow-y-auto py-4 px-3 space-y-5">
+        <nav aria-label="Main navigation" className="flex-1 overflow-y-auto py-4 px-3 space-y-5">
           {NAV_GROUPS.map(group => (
             <div key={group.label}>
               <p className="section-label mb-1">{group.label}</p>
@@ -100,9 +101,10 @@ export default function Sidebar({ isOpen, onClose }) {
                       key={item.path}
                       to={item.path}
                       onClick={onClose}
+                      aria-current={isActive ? 'page' : undefined}
                       className={`nav-link ${isActive ? 'active' : ''}`}
                     >
-                      <item.icon size={15} strokeWidth={isActive ? 2.5 : 2} />
+                      <item.icon size={15} strokeWidth={isActive ? 2.5 : 2} aria-hidden="true" />
                       <span>{item.label}</span>
                     </Link>
                   )

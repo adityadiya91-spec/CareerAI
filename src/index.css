@@ -93,7 +93,22 @@
   .dark ::-webkit-scrollbar-thumb:hover {
     background: rgba(255, 255, 255, 0.25);
   }
-}
+
+  /* Focus-visible styles — keyboard navigation accessibility */
+  :focus-visible {
+    outline: 2px solid hsl(var(--ring));
+    outline-offset: 2px;
+    border-radius: 4px;
+  }
+
+  /* Font rendering optimisations */
+  html {
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: 'kern' 1, 'liga' 1;
+  }
+} /* end @layer base */
 
 /* ============================================================
    GLASSMORPHISM COMPONENTS
@@ -130,6 +145,7 @@
     backdrop-filter: blur(20px) saturate(180%);
     -webkit-backdrop-filter: blur(20px) saturate(180%);
     border-bottom: 1px solid rgba(255, 255, 255, 0.75);
+    will-change: transform;
   }
   .dark .glass-topbar {
     background: rgba(13, 13, 13, 0.75);

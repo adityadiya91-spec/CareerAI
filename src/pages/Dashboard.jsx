@@ -1,4 +1,5 @@
 import { useOutletContext } from 'react-router-dom'
+import SEOHead from '../components/ui/SEOHead'
 import {
   FileText, ScanText, ShieldCheck, Sparkles, Mail, Globe,
   Linkedin, MessageSquare, Briefcase, BarChart3, Clock, ArrowRight
@@ -33,6 +34,11 @@ export default function Dashboard() {
 
   return (
     <div className="space-y-8">
+      <SEOHead
+        title="Dashboard"
+        description="Your AI-powered career command centre. Build resumes, check ATS scores, track applications, and get AI-driven insights — all in one place."
+        path="/"
+      />
       {/* Hero Banner */}
       <div className="relative overflow-hidden rounded-3xl bg-primary text-primary-foreground p-8 sm:p-10">
         {/* Dot pattern overlay */}

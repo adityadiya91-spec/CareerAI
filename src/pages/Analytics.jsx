@@ -1,4 +1,5 @@
 import { BarChart3, Briefcase, TrendingUp, MessageSquare, Star } from 'lucide-react'
+import SEOHead from '../components/ui/SEOHead'
 import PageHeader from '../components/ui/PageHeader'
 import StatCard from '../components/ui/StatCard'
 
@@ -38,6 +39,11 @@ function BarChart({ data, color = 'bg-primary/30' }) {
 export default function Analytics() {
   return (
     <div className="space-y-6">
+      <SEOHead
+        title="Career Analytics"
+        description="Visualise your job search performance with monthly application trends, ATS score history, interview rate metrics, and skill progress tracking."
+        path="/analytics"
+      />
       <PageHeader
         icon={BarChart3}
         title="Analytics"

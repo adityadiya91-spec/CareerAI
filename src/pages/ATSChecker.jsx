@@ -1,4 +1,5 @@
 import { ShieldCheck, UploadCloud, Info, Sparkles } from 'lucide-react'
+import SEOHead from '../components/ui/SEOHead'
 import PageHeader from '../components/ui/PageHeader'
 
 const ATS_CHECKS = [
@@ -12,6 +13,11 @@ const ATS_CHECKS = [
 export default function ATSChecker() {
   return (
     <div className="space-y-6">
+      <SEOHead
+        title="ATS Checker"
+        description="Scan your resume against Applicant Tracking Systems. Identify keyword gaps, formatting issues, and get an ATS compatibility score before you apply."
+        path="/ats-checker"
+      />
       <PageHeader
         icon={ShieldCheck}
         iconColor="bg-emerald-50 text-emerald-600 dark:bg-emerald-950/40 dark:text-emerald-400"

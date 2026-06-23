@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { Bot, Eye, EyeOff, Sparkles } from 'lucide-react'
+import SEOHead from '../../components/ui/SEOHead'
 import { useAuth } from '../../context/AuthContext'
 
 export default function Login() {
@@ -16,6 +17,11 @@ export default function Login() {
 
   return (
     <div className="min-h-screen flex items-center justify-center px-4 py-12">
+      <SEOHead
+        title="Sign In"
+        description="Sign in to your CareerAI account and continue your AI-powered job search journey."
+        path="/login"
+      />
       <div className="w-full max-w-sm">
         {/* Logo */}
         <div className="flex flex-col items-center mb-8">

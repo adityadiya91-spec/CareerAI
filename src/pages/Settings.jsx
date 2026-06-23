@@ -1,4 +1,5 @@
 import { Settings as SettingsIcon, User, Bell, Shield, Palette, CreditCard, ChevronRight } from 'lucide-react'
+import SEOHead from '../components/ui/SEOHead'
 
 const SETTINGS_ITEMS = [
   { icon: User,       title: 'Profile',              desc: 'Update your personal information and avatar.',     to: '/profile' },
@@ -11,6 +12,11 @@ const SETTINGS_ITEMS = [
 export default function Settings() {
   return (
     <div className="space-y-6 max-w-2xl">
+      <SEOHead
+        title="Settings"
+        description="Manage your CareerAI account preferences — profile, notifications, privacy, appearance, and billing settings."
+        path="/settings"
+      />
       <div>
         <h1 className="text-2xl sm:text-3xl font-bold tracking-tight">Settings</h1>
         <p className="text-sm text-muted-foreground mt-1">Manage your account preferences and configurations.</p>
